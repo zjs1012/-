@@ -1,0 +1,16 @@
+{
+  "componentName": "RefererPieChart",
+  "chartType": "pie",
+  "title": "某站点用户访问来源",
+  "subtitle": "Fake Data",
+  "seriesName": "Access From",
+  "pieData": [
+    { "value": 1048, "name": "Search Engine" },
+    { "value": 735, "name": "Direct" },
+    { "value": 580, "name": "Email" },
+    { "value": 484, "name": "Union Ads" },
+    { "value": 300, "name": "Video Ads" }
+  ],
+  "width": "100%",
+  "height": "420px"
+}

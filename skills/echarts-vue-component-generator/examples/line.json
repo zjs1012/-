@@ -1,0 +1,11 @@
+{
+  "componentName": "TrafficLineChart",
+  "chartType": "line",
+  "title": "基础折线图",
+  "subtitle": "来自 ECharts simple 示例",
+  "seriesName": "访问量",
+  "xAxisData": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+  "seriesData": [150, 230, 224, 218, 135, 147, 260],
+  "width": "100%",
+  "height": "420px"
+}

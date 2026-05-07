@@ -1,0 +1,10 @@
+{
+  "componentName": "CompletionLiquidChart",
+  "chartType": "liquidFill",
+  "title": "基础水球图",
+  "seriesName": "完成率",
+  "liquidData": [0.66, 0.55, 0.4, 0.3],
+  "unit": "%",
+  "width": "100%",
+  "height": "420px"
+}
